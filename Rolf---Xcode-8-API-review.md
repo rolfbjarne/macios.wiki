@@ -5,7 +5,7 @@ https://gist.github.com/spouliot/fedea9ba7e1562acee5398baa47576de
 
 might be worth looking into the API added in tvOS
 
-* [ ] ExternalAccessory (available, beta 6)
+* [x] ExternalAccessory (available, beta 6)
 * [ ] HomeKit (available, beta 6)
 * [ ] MultipeerConnectivity (available, beta 6)
 * [ ] Photos (available, beta 6)
