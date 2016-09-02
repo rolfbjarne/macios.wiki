@@ -3,9 +3,8 @@ Based on the ignored tests: https://github.com/mono/mono/commit/51de6e83eb3e3c64
 System.Net.Http
 ===============
 
-* System.Net.Http.HttpClient
-    * in-utilize HttpClientHandler
-    * make the NSUrlSessionHandler the default
+* System.Net.Http.HttpClient: make NSUrlSessionHandler the default
+* System.Net.Http.HttpClientHandler: in-utilize the whole thing
 
 System
 ======
