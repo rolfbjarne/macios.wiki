@@ -5,7 +5,7 @@ https://gist.github.com/spouliot/fedea9ba7e1562acee5398baa47576de
 
 might be worth looking into the API added in tvOS
 
-* [x] ExternalAccessory (available, beta 6)
+* [x] ExternalAccessory (available, beta 6) [PR](https://github.com/xamarin/xamarin-macios/pull/751)
 * [x] HomeKit (available, beta 6) [PR NOT SUBMITTED]
 * [ ] MultipeerConnectivity (available, beta 6)
 * [ ] Photos (available, beta 6)
