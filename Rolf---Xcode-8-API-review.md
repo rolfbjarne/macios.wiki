@@ -20,4 +20,4 @@ might be worth looking into the API added in tvOS
 * [ ] PhotosUI (available, beta 6)
 * [ ] ReplayKit (available, beta 6)
 * [ ] UserNotification (available, beta 6)
-* [ ] VideoSubscriberAccount (available, beta 6)
+* [x] VideoSubscriberAccount (available, beta 6) [PR)(https://github.com/xamarin/xamarin-macios/pull/752)
