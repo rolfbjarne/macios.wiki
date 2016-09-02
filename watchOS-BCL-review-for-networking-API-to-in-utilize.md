@@ -1,0 +1,23 @@
+Based on the ignored tests: https://github.com/mono/mono/commit/51de6e83eb3e3c64153de6e592d773e0bd49c0c8
+
+* System.Net.Http.HttpClient
+    * in-utilize HttpClientHandler
+    * make the NSUrlSessionHandler the default
+
+* System.Net.Mail.SmtpClient: in-utilize the whole thing
+* System.Net.Sockets.TcpClient: in-utilize the whole thing
+* System.Net.Sockets.TcpListener: in-utilize the whole thing
+* System.Net.Sockets.UdpClient: in-utilize the whole thing
+
+* System.Net.Sockets.Socket: no change
+  * Some types of sockets work fine, so we can't do anything easily here. Also this is a low-level API, so imho users should be exposed to potentially low-level behavior.
+
+* System.Net.Dns: in-utilize the whole thing.
+* System.Net.FileWebRequest: in-utilize the whole thing.
+* System.Net.FtpWebRequest: in-utilize the whole thing.
+* System.Net.HttpListener: in-utilize the whole thing.
+* System.Net.HttpListenerRequest: in-utilize the whole thing.
+* System.Net.HttpWebRequest: in-utilize the whole thing.
+* System.Net.HttpWebResponse: in-utilize the whole thing.
+* System.Net.WebClient: in-utilize the whole thing.
+* System.Net.WebRequest: in-utilize the whole thing.
