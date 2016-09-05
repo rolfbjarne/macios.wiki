@@ -1,12 +1,25 @@
 that can be done in several ways (we won’t be able to cover all of them), including reviewing the API diff to stuff that looks weird
 
-* Review api definition & custom code for:
-    * stuff that looks weird
-    * obsolete
 
-* Review api diff for:
-    * stuff that looks weird
-    * obsolete
+* Review tasks:
+
+    * [ ] Review api definition & custom code for:
+        * [ ] stuff that looks weird
+        * [ ] long objc-looking names
+        * [ ] obsolete
+        * [ ] extraneous models
+        * [ ] non-internal fields
+        * [ ] async candidates
+        * [ ] designated initializers
+        * [ ] candidates for abstract types
+
+    * Review api diff for:
+        * [ ] stuff that looks weird
+        * [ ] long objc-looking names
+        * [ ] obsolete
+        * [ ] extraneous models
+        * [ ] non-internal fields
+        * [ ] async candidates
 
 https://gist.github.com/spouliot/ed4d466d733dfe1ee4b21b4317e370a1
 https://gist.github.com/spouliot/fedea9ba7e1562acee5398baa47576de
@@ -19,5 +32,22 @@ might be worth looking into the API added in tvOS
 * [ ] Photos (available, beta 6)
 * [ ] PhotosUI (available, beta 6)
 * [ ] ReplayKit (available, beta 6)
+    * [ ] Review api definition & custom code for:
+        * [ ] stuff that looks weird
+        * [ ] long objc-looking names
+        * [ ] obsolete
+        * [ ] extraneous models
+        * [ ] non-internal fields
+        * [ ] async candidates
+        * [ ] designated initializers
+        * [ ] candidates for abstract types
+
+    * Review api diff for:
+        * [ ] stuff that looks weird
+        * [ ] long objc-looking names
+        * [ ] obsolete
+        * [ ] extraneous models
+        * [ ] non-internal fields
+        * [ ] async candidates
 * [x] UserNotification (available, beta 6) [PR PENDING] [xcode8-usernotification-review](https://github.com/rolfbjarne/xamarin-macios/tree/xcode8-usernotifications-review)
 * [x] VideoSubscriberAccount (available, beta 6) [PR](https://github.com/xamarin/xamarin-macios/pull/752)
