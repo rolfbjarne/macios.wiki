@@ -13,7 +13,7 @@ that can be done in several ways (we won’t be able to cover all of them), incl
         * [ ] designated initializers
         * [ ] candidates for abstract types
 
-    * [-] Review api diff for:
+    * [ ] Review api diff for:
         * [ ] stuff that looks weird
         * [ ] long objc-looking names
         * [ ] obsolete
