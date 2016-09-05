@@ -4,11 +4,12 @@ that can be done in several ways (we won’t be able to cover all of them), incl
 * Review tasks:
 
     * [ ] Review api definition & custom code for:
+        * [ ] fixmes
         * [ ] stuff that looks weird
         * [ ] long objc-looking names
-        * [ ] obsolete
-        * [ ] extraneous models
-        * [ ] non-internal fields
+        * [x] obsolete
+        * [x] extraneous models
+        * [x] non-internal fields
         * [ ] async candidates
         * [ ] designated initializers
         * [ ] candidates for abstract types
