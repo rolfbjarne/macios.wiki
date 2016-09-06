@@ -4,12 +4,12 @@ that can be done in several ways (we won’t be able to cover all of them), incl
 * Review tasks:
 
     * [ ] Review api definition & custom code for:
-        * [ ] fixmes
+        * [ ] FIXMEs / TODOs
         * [ ] stuff that looks weird
         * [ ] long objc-looking names
-        * [x] obsolete
-        * [x] extraneous models
-        * [x] non-internal fields
+        * [ ] obsolete
+        * [ ] extraneous models
+        * [ ] non-internal fields
         * [ ] async candidates
         * [ ] designated initializers
         * [ ] candidates for abstract types
@@ -32,13 +32,31 @@ might be worth looking into the API added in tvOS
 * [ ] MultipeerConnectivity (available, beta 6)
 * [ ] Photos (available, beta 6)
 * [ ] PhotosUI (available, beta 6)
-* [ ] ReplayKit (available, beta 6)
     * [ ] Review api definition & custom code for:
+        * [x] FIXMEs / TODOs
         * [ ] stuff that looks weird
         * [ ] long objc-looking names
         * [ ] obsolete
         * [ ] extraneous models
         * [ ] non-internal fields
+        * [ ] async candidates
+        * [ ] designated initializers
+        * [ ] candidates for abstract types
+
+    * [ ] Review api diff for:
+        * [ ] stuff that looks weird
+        * [ ] long objc-looking names
+        * [ ] obsolete
+        * [ ] extraneous models
+        * [ ] non-internal fields
+        * [ ] async candidates
+* [ ] ReplayKit (available, beta 6)
+    * [ ] Review api definition & custom code for:
+        * [ ] stuff that looks weird
+        * [ ] long objc-looking names
+        * [x] obsolete
+        * [x] extraneous models
+        * [x] non-internal fields
         * [ ] async candidates
         * [ ] designated initializers
         * [ ] candidates for abstract types
