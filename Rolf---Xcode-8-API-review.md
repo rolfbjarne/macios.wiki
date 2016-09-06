@@ -34,22 +34,22 @@ might be worth looking into the API added in tvOS
 * [ ] PhotosUI (available, beta 6)
     * [ ] Review api definition & custom code for:
         * [x] FIXMEs / TODOs
-        * [ ] stuff that looks weird
-        * [ ] long objc-looking names
-        * [ ] obsolete
-        * [ ] extraneous models
-        * [ ] non-internal fields
-        * [ ] async candidates
-        * [ ] designated initializers
-        * [ ] candidates for abstract types
-
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
+        * [x] obsolete
+        * [x] extraneous models
+        * [x] non-internal fields
+        * [x] async candidates
+        * [x] designated initializers
+        * [x] candidates for abstract types
     * [ ] Review api diff for:
-        * [ ] stuff that looks weird
-        * [ ] long objc-looking names
-        * [ ] obsolete
-        * [ ] extraneous models
-        * [ ] non-internal fields
-        * [ ] async candidates
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
+        * [x] obsolete
+        * [x] extraneous models
+        * [x] non-internal fields
+        * [x] async candidates
+
 * [ ] ReplayKit (available, beta 6)
     * [ ] Review api definition & custom code for:
         * [ ] stuff that looks weird
