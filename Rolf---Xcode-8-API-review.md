@@ -23,7 +23,6 @@ that can be done in several ways (we won’t be able to cover all of them), incl
         * [ ] async candidates
 
 https://gist.github.com/spouliot/ed4d466d733dfe1ee4b21b4317e370a1
-https://gist.github.com/spouliot/fedea9ba7e1562acee5398baa47576de
 
 might be worth looking into the API added in tvOS
 
