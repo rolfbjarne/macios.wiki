@@ -5,9 +5,9 @@ that can be done in several ways (we won’t be able to cover all of them), incl
 
     * [ ] Review api definition & custom code for:
         * [ ] FIXMEs / TODOs
+        * [ ] obsolete
         * [ ] stuff that looks weird
         * [ ] long objc-looking names
-        * [ ] obsolete
         * [ ] extraneous models
         * [ ] non-internal fields
         * [ ] async candidates
@@ -27,12 +27,16 @@ https://gist.github.com/spouliot/fedea9ba7e1562acee5398baa47576de
 
 might be worth looking into the API added in tvOS
 
-* [x] ExternalAccessory (available, beta 6) [PR](https://github.com/xamarin/xamarin-macios/pull/751)
-* [x] HomeKit (available, beta 6) [PR PENDING] [xcode8-homekit-review](https://github.com/rolfbjarne/xamarin-macios/tree/xcode8-homekit-review)
-* [ ] MultipeerConnectivity (available, beta 6)
-* [ ] Photos (available, beta 6)
-* [ ] PhotosUI (available, beta 6)
-    * [ ] Review api definition & custom code for:
+* [x] ExternalAccessory [PR](https://github.com/xamarin/xamarin-macios/pull/751)
+
+* [x] HomeKit [PR](https://github.com/xamarin/xamarin-macios/pull/785)
+
+* [ ] MultipeerConnectivity
+
+* [ ] Photos
+
+* [x] PhotosUI [PR](https://github.com/xamarin/xamarin-macios/pull/774)
+    * [x] Review api definition & custom code for:
         * [x] FIXMEs / TODOs
         * [x] stuff that looks weird
         * [x] long objc-looking names
@@ -50,23 +54,62 @@ might be worth looking into the API added in tvOS
         * [x] non-internal fields
         * [x] async candidates
 
-* [ ] ReplayKit (available, beta 6)
-    * [ ] Review api definition & custom code for:
-        * [ ] stuff that looks weird
-        * [ ] long objc-looking names
+* [x] ReplayKit [PR 1](https://github.com/xamarin/xamarin-macios/pull/806) [PR 2](https://github.com/xamarin/xamarin-macios/pull/807)
+    * [x] Review api definition & custom code for:
+        * [x] FIXMEs / TODOs
+        * [x] obsolete
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
+        * [x] extraneous models
+        * [x] non-internal fields
+        * [x] async candidates
+        * [x] designated initializers
+        * [x] candidates for abstract types
+
+    * [x] Review api diff for:
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
         * [x] obsolete
         * [x] extraneous models
         * [x] non-internal fields
-        * [ ] async candidates
-        * [ ] designated initializers
-        * [ ] candidates for abstract types
+        * [x] async candidates
 
-    * Review api diff for:
-        * [ ] stuff that looks weird
-        * [ ] long objc-looking names
-        * [ ] obsolete
-        * [ ] extraneous models
-        * [ ] non-internal fields
-        * [ ] async candidates
-* [x] UserNotification (available, beta 6) [PR PENDING] [xcode8-usernotification-review](https://github.com/rolfbjarne/xamarin-macios/tree/xcode8-usernotifications-review)
-* [x] VideoSubscriberAccount (available, beta 6) [PR](https://github.com/xamarin/xamarin-macios/pull/752)
+* [x] UserNotification [PR 1](https://github.com/xamarin/xamarin-macios/pull/773) [PR 2](https://github.com/xamarin/xamarin-macios/pull/784)
+    * [x] Review api definition & custom code for:
+        * [x] FIXMEs / TODOs
+        * [x] obsolete
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
+        * [x] extraneous models
+        * [x] non-internal fields
+        * [x] async candidates
+        * [x] designated initializers
+        * [x] candidates for abstract types
+
+    * [x] Review api diff for:
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
+        * [x] obsolete
+        * [x] extraneous models
+        * [x] non-internal fields
+        * [x] async candidates
+
+* [x] VideoSubscriberAccount [PR 1](https://github.com/xamarin/xamarin-macios/pull/752) [PR 2](https://github.com/xamarin/xamarin-macios/pull/771)
+    * [x] Review api definition & custom code for:
+        * [x] FIXMEs / TODOs
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
+        * [x] obsolete
+        * [x] extraneous models
+        * [x] non-internal fields
+        * [x] async candidates
+        * [x] designated initializers
+        * [x] candidates for abstract types
+
+    * [x] Review api diff for:
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
+        * [x] obsolete
+        * [x] extraneous models
+        * [x] non-internal fields
+        * [x] async candidates
