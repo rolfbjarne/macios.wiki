@@ -30,7 +30,26 @@ might be worth looking into the API added in tvOS
 
 * [x] HomeKit [PR](https://github.com/xamarin/xamarin-macios/pull/785)
 
-* [ ] MultipeerConnectivity
+* [ ] MultipeerConnectivity [PR](https://github.com/xamarin/xamarin-macios/pull/808)
+
+    * [ ] Review api definition & custom code for:
+        * [x] FIXMEs / TODOs
+        * [x] obsolete
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
+        * [x] extraneous models
+        * [x] non-internal fields
+        * [x] async candidates
+        * [x] designated initializers
+        * [x] candidates for abstract types
+
+    * [x] Review api diff for:
+        * [x] stuff that looks weird
+        * [x] long objc-looking names
+        * [x] obsolete
+        * [x] extraneous models
+        * [x] non-internal fields
+        * [x] async candidates
 
 * [ ] Photos
 
