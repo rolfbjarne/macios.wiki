@@ -23,8 +23,8 @@ System
     * not sure what else doesn't work
 * [a] System.Net.FtpWebRequest: in-utilize the whole thing.
 * [a] System.Net.FtpWebResponse: in-utilize the whole thing.
-* [ ] System.Net.HttpListener: in-utilize the whole thing.
-* [ ] System.Net.HttpListenerRequest: in-utilize the whole thing.
+* [a] System.Net.HttpListener: in-utilize the whole thing.
+* [a] System.Net.HttpListenerRequest: in-utilize the whole thing.
 * [ ] System.Net.HttpWebRequest: in-utilize the whole thing.
 * [ ] System.Net.HttpWebResponse: in-utilize the whole thing.
 * [ ] System.Net.WebClient: in-utilize the whole thing.
