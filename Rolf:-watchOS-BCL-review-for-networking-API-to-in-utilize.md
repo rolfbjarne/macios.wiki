@@ -10,9 +10,9 @@ System
 ======
 
 * [a] System.Net.Mail.SmtpClient: in-utilize the whole thing
-* [ ] System.Net.Sockets.TcpClient: in-utilize the whole thing
-* [ ] System.Net.Sockets.TcpListener: in-utilize the whole thing
-* [ ] System.Net.Sockets.UdpClient: in-utilize the whole thing
+* [a] System.Net.Sockets.TcpClient: in-utilize the whole thing
+* [a] System.Net.Sockets.TcpListener: in-utilize the whole thing
+* [a] System.Net.Sockets.UdpClient: in-utilize the whole thing
 
 * System.Net.Sockets.Socket: no change
   * Some types of sockets work fine, so we can't do anything easily here. Also this is a low-level API, so imho users should be exposed to potentially low-level behavior.
