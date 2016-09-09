@@ -19,7 +19,8 @@ System
 
 * [ ] System.Net.Dns: ?
     * GetHostName () works
-    * not sure what doesn't work
+    * GetHostEntry () does not work (not even the local hostname returned by GetHostName ())
+    * not sure what else doesn't work
 * [ ] System.Net.FileWebRequest: in-utilize the whole thing.
 * [ ] System.Net.FtpWebRequest: in-utilize the whole thing.
 * [ ] System.Net.HttpListener: in-utilize the whole thing.
