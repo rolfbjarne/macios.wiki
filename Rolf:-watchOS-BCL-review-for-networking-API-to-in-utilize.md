@@ -21,7 +21,8 @@ System
     * GetHostName () works
     * GetHostEntry () does not work (not even the local hostname returned by GetHostName ())
     * not sure what else doesn't work
-* [ ] System.Net.FtpWebRequest: in-utilize the whole thing.
+* [a] System.Net.FtpWebRequest: in-utilize the whole thing.
+* [a] System.Net.FtpWebResponse: in-utilize the whole thing.
 * [ ] System.Net.HttpListener: in-utilize the whole thing.
 * [ ] System.Net.HttpListenerRequest: in-utilize the whole thing.
 * [ ] System.Net.HttpWebRequest: in-utilize the whole thing.
