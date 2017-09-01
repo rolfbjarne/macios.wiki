@@ -1,0 +1,133 @@
+#!/usr/bin/env /Library/Frameworks/Mono.framework/Commands/csharp
+
+using System.IO;
+using System.Text;
+
+// They does not change often;
+// I want them always listed in the same order;
+// I want them listed even if there's no change
+string [] platforms = { "iOS", "tvOS", "watchOS", "macOS" };
+
+var args = Environment.GetCommandLineArgs ();
+// first arg is "/Library/Frameworks/Mono.framework/Versions/4.8.0/lib/mono/4.5/csharp.exe"
+// second arg the script itself
+// then comes the ones we care about: the date and the number of weeks
+
+var xcode = args [2];
+
+var betas = new SortedSet<string> ();
+var frameworks = new SortedSet<string> ();
+
+foreach (var beta_dir in Directory.GetDirectories (xcode)) {
+	betas.Add (Path.GetFileName (beta_dir));
+
+	foreach (var platform in Directory.GetDirectories (beta_dir)) {
+		foreach (var framework_dir in Directory.GetFiles (platform)) {
+			var file = Path.GetFileName (framework_dir);
+			var n = file.IndexOf ('-');
+			if (n == -1)
+				continue; // e.g. .DS_Store
+			var fx = file.Substring (0, n);
+			frameworks.Add (fx);
+		}
+	}
+}
+
+StringBuilder table = new StringBuilder ();
+
+table.Append ("| framework |");
+foreach (var platform in platforms)
+	table.Append ($" {platform} |");
+table.AppendLine ();
+
+table.Append ("|");
+for (int i = 0; i < platforms.Length + 1; i++)
+	table.Append (" ------------- |");
+table.AppendLine ();
+
+foreach (var framework in frameworks) {
+	bool complete = true;
+	StringBuilder sb = new StringBuilder ();
+
+	var fx_empty = true;
+	foreach (var platform in platforms) {
+		bool present = false;
+		foreach (var beta in betas) {
+			var name = $"{framework}-{platform}-{xcode}-{beta}";
+			var file = Path.Combine (xcode, beta, platform, name + ".md");
+			// check if the file exists
+			if (!File.Exists (file))
+				continue;
+			present = true;
+			var empty = true;
+			int n = 0;
+			var beta_name = beta.Replace ("beta", "b");
+			foreach (var line in File.ReadLines (file)) {
+				// check for an URL
+				if (line.StartsWith ("https://", StringComparison.Ordinal)) {
+					fx_empty = empty = false;
+					// check for a PR
+					if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/pull/", StringComparison.Ordinal)) {
+						var pr = line.Substring (line.LastIndexOf ('/') + 1);
+						sb.Append ($" [~~{beta_name}~~]({name}) [PR{pr}]({line}) <br> ");
+						break;
+					}
+					complete = false;
+					// check for a bug report
+					if (line.StartsWith ("https://bugzilla.xamarin.com/show_bug.cgi?id=", StringComparison.Ordinal)) {
+						var bug = line.Substring (line.LastIndexOf ('=') + 1);
+						sb.Append ($" [{beta_name}]({name}) [#{bug}]({line}) <br> ");
+					}
+					// check for a trello card
+					if (line.StartsWith ("https://trello.com", StringComparison.Ordinal)) {
+						sb.Append ($" [{beta_name}]({name}) [trello]({line}) <br> ");
+					}
+					break;
+				}
+				// check if the file was claimed (and by who)
+				if (line.StartsWith ("##", StringComparison.Ordinal)) {
+					fx_empty = empty = false;
+					complete = false;
+					sb.Append ($" [{beta_name}]({name}) **{line.Substring (2).Trim ()}** <br> ");
+					break;
+				}
+				// we have no found what any marker so this is an unassigned binding
+				if (n++ > 3) {
+					fx_empty = empty = false;
+					complete = false;
+					sb.Append ($" [{beta_name}]({name}) **???** <br> ");
+					break;
+				}
+			}
+			if (empty)
+				sb.Append ($" [~~{beta_name}~~]({name}) *nothing* <br> ");
+		}
+
+		if (!present)
+			sb.Append (" -");
+
+		sb.Append (" |");
+	}
+	if (fx_empty)
+		table.Append ($"| ~~{framework}~~ |");
+	else if (complete)
+		table.Append ($"| {framework} |");
+	else
+		table.Append ($"| **{framework}** |");
+	table.AppendLine (sb.ToString ());
+}
+
+table.AppendLine ("### HOWTO");
+table.AppendLine ("* **Do not directly modify the table (it's generated) or the script**;");
+table.AppendLine ("* When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.");
+table.AppendLine ("* When you created a PR for a given framework: remove your name and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.");
+table.AppendLine ("* When the PR has been merged: empty the entire API diff file and keep the framework line and the PR URL only.
+table.AppendLine ("* Finally run `./update.csharp xcode9` to renegerate the table and commit `xcode9/xcode9-Bindings-Status.md` with your changes (substitute `xcode9` with the current binding season).");
+
+table.AppendLine ("### Legend");
+table.AppendLine ("* There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);");
+table.AppendLine ("* The bindings are not complete for frameworks in **bold**;");
+table.AppendLine ("* Bindings are done (does not mean tested or final) for frameworks without text decorations;")
+
+File.WriteAllText (Path.Combine (xcode, $"{xcode}-Bindings-Status.md"), table.ToString ());
+Environment.Exit (0);

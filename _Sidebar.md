@@ -1,38 +1,23 @@
+- [HOME](https://github.com/xamarin/xamarin-macios/wiki)
+
 Bindings
 ========
 
-- [README](https://github.com/xamarin/xamarin-macios/wiki/Bindings)
+- [README](https://github.com/xamarin/xamarin-macios/wiki/BINDINGS)
+- [xcode9 Status](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status)
 
-### Sections
+Tips & tricks
+=============
 
-###### iOS
-- [iOS 10 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta1)
-- [iOS 10 Beta 1 to 2](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta2)
-- [iOS 10 Beta 2 to 3](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta3)
-- [iOS 10 Beta 3 to 4](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta4)
-- [iOS 10 Beta 4 to 5](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta5)
-- [iOS 10 Beta 5 to 6](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta6)
+- [Continuous Integration](https://github.com/xamarin/xamarin-macios/wiki/Continuous-Integration)
+- [Https debugging with Charles](https://github.com/xamarin/xamarin-macios/wiki/Debugging-Https-bugs-using-Charles)
+- [Debugging on watchOS devices](https://github.com/xamarin/xamarin-macios/wiki/Debugging-on-watchOS-device)
+- [Git](https://github.com/xamarin/xamarin-macios/wiki/Git-tips-&-tricks)
 
-###### tvOS
-- [tvOS 10 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta1)
-- [tvOS 10 Beta 1 to 2](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta2)
-- [tvOS 10 Beta 2 to 3](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta3)
-- [tvOS 10 Beta 3 to 4](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta4)
-- [tvOS 10 Beta 4 to 5](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta5)
-- [tvOS 10 Beta 5 to 6](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta6)
+Release Notes
+=============
 
-###### watchOS
-- [watchOS 3 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/watchOS-Beta1)
-- [watchOS 3 Beta 1 to 2](https://github.com/xamarin/xamarin-macios/wiki/watchOS-Beta2)
-- [watchOS 3 Beta 2 to 3](https://github.com/xamarin/xamarin-macios/wiki/watchOS-Beta3)
-- [watchOS 3 Beta 3 to 4](https://github.com/xamarin/xamarin-macios/wiki/watchOS-Beta4)
-- [watchOS 3 Beta 4 to 5](https://github.com/xamarin/xamarin-macios/wiki/watchOS-Beta5)
-- [watchOS 3 Beta 5 to 6](https://github.com/xamarin/xamarin-macios/wiki/watchOS-Beta6)
-
-###### macOS
-- [macOS 10.12 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta1)
-- [macOS 10.12 Beta 1 to 2](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta2)
-- [macOS 10.12 Beta 2 to 3](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta3)
-- [macOS 10.12 Beta 3 to 4](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta4)
-- [macOS 10.12 Beta 4 to 5](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta5)
-- [macOS 10.12 Beta 5 to 6](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta6)
+- [Xamarin.iOS 10.15 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.15)
+- [Xamarin.iOS 10.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.99)
+- [Xamarin.Mac 3.9 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.9)
+- [Xamarin.Mac 3.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.99)
